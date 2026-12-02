@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Training Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-[#ed563b] selection:text-white">
+
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="#top" id="logo" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 uppercase">
+        TRAINING <span class="text-[#ed563b]">STUDIO</span>
+      </a>
+
+      <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold tracking-wider uppercase">
+        <a href="#top" class="nav-link text-[#ed563b]">Home</a>
+        <a href="#features" class="nav-link text-slate-800 hover:text-[#ed563b] transition-colors">About</a>
+        <a href="#our-classes" class="nav-link text-slate-800 hover:text-[#ed563b] transition-colors">Classes</a>
+        <a href="#schedule" class="nav-link text-slate-800 hover:text-[#ed563b] transition-colors">Schedules</a>
+        <a href="#contact-us" class="nav-link text-slate-800 hover:text-[#ed563b] transition-colors">Contact</a>
+        <a href="#contact-us" class="bg-[#ed563b] hover:bg-[#f9735b] text-white px-5 py-3 transition-colors">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero-section">
+    <video autoplay muted loop playsinline poster="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1600" class="hero-video">
+      <source src="https://videos.pexels.com/video-files/4753988/4753988-hd_1920_1080_25fps.mp4" type="video/mp4" />
+      <source src="https://videos.pexels.com/video-files/3196236/3196236-hd_1920_1080_25fps.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+      <h6 class="text-white text-sm sm:text-base font-extrabold tracking-widest uppercase mb-4">
+        Work Harder, Get Stronger
+      </h6>
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-black text-white uppercase tracking-tight mb-7">
+        Easy With Our <span class="text-[#ed563b]">Gym</span>
+      </h1>
+      <a href="#features" class="inline-block bg-[#ed563b] hover:bg-[#f9735b] text-white text-xs sm:text-sm font-semibold uppercase tracking-wider px-7 py-3.5 transition-colors">
+        Become A Member
+      </a>
+    </div>
+  </section>
+
+  <section id="features" class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-wide text-slate-900">
+          Choose <span class="text-[#ed563b]">Program</span>
+        </h2>
+        <div class="flex justify-center my-4 text-[#ed563b]">
+          <svg class="w-11 h-4" viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M2 10 L10 3 L18 10 L26 3 L34 10 L42 3" />
+          </svg>
+        </div>
+        <p class="text-sm text-slate-500 leading-relaxed">
+          Build lasting strength, endurance, and flexibility with structured training programs designed for every fitness level.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-10">
+        <div class="flex items-start gap-6">
+          <div class="w-24 h-24 rounded-md bg-[#ed563b] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <i class="fa-solid fa-dumbbell text-3xl"></i>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-slate-900 mb-1.5">Basic Fitness</h4>
+            <p class="text-sm text-slate-500 leading-relaxed mb-2">
+              Develop core stability, daily stamina, and balanced full-body conditioning through guided foundational workouts.
+            </p>
+            <a href="#our-classes" class="text-xs font-semibold uppercase tracking-wider text-[#ed563b] hover:underline">
+              Discover More
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-6">
+          <div class="w-24 h-24 rounded-md bg-[#ed563b] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <i class="fa-solid fa-weight-hanging text-3xl"></i>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-slate-900 mb-1.5">Advanced Muscle Course</h4>
+            <p class="text-sm text-slate-500 leading-relaxed mb-2">
+              Progressive overload routines focused on hypertrophy, compound lifts, and measurable muscular strength gains.
+            </p>
+            <a href="#our-classes" class="text-xs font-semibold uppercase tracking-wider text-[#ed563b] hover:underline">
+              Discover More
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-6">
+          <div class="w-24 h-24 rounded-md bg-[#ed563b] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <i class="fa-solid fa-heart-pulse text-3xl"></i>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-slate-900 mb-1.5">New Gym Training</h4>
+            <p class="text-sm text-slate-500 leading-relaxed mb-2">
+              Step-by-step orientation to gym equipment, proper lifting posture, and safe weekly workout progression.
+            </p>
+            <a href="#our-classes" class="text-xs font-semibold uppercase tracking-wider text-[#ed563b] hover:underline">
+              Discover More
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-6">
+          <div class="w-24 h-24 rounded-md bg-[#ed563b] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <i class="fa-solid fa-spa text-3xl"></i>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-slate-900 mb-1.5">Yoga Training</h4>
+            <p class="text-sm text-slate-500 leading-relaxed mb-2">
+              Improve joint mobility, breathing control, and active recovery with focused flexibility and balance sessions.
+            </p>
+            <a href="#our-classes" class="text-xs font-semibold uppercase tracking-wider text-[#ed563b] hover:underline">
+              Discover More
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-6">
+          <div class="w-24 h-24 rounded-md bg-[#ed563b] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <i class="fa-solid fa-person-running text-3xl"></i>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-slate-900 mb-1.5">Basic Muscle Course</h4>
+            <p class="text-sm text-slate-500 leading-relaxed mb-2">
+              Targeted resistance training combining free weights and machines to tone muscles and boost metabolism.
+            </p>
+            <a href="#our-classes" class="text-xs font-semibold uppercase tracking-wider text-[#ed563b] hover:underline">
+              Discover More
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-6">
+          <div class="w-24 h-24 rounded-md bg-[#ed563b] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <i class="fa-solid fa-medal text-3xl"></i>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-slate-900 mb-1.5">Body Building Course</h4>
+            <p class="text-sm text-slate-500 leading-relaxed mb-2">
+              High-volume split routines paired with structured conditioning to sculpt symmetry and peak physique.
+            </p>
+            <a href="#our-classes" class="text-xs font-semibold uppercase tracking-wider text-[#ed563b] hover:underline">
+              Discover More
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="cta-overlay"></div>
+    <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl sm:text-4xl font-extrabold uppercase text-white tracking-wide mb-4">
+        Don’t <span class="text-[#ed563b]">Think</span>, Begin <span class="text-[#ed563b]">Today</span>!
+      </h2>
+      <p class="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed mb-8">
+        Start your transformation with expert coaching, modern equipment, and an energetic community ready to push you forward.
+      </p>
+      <a href="#contact-us" class="inline-block bg-[#ed563b] hover:bg-[#f9735b] text-white text-xs sm:text-sm font-semibold uppercase tracking-wider px-7 py-3.5 transition-colors">
+        Become A Member
+      </a>
+    </div>
+  </section>
+
+  <section id="our-classes" class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-wide text-slate-900">
+          Our <span class="text-[#ed563b]">Classes</span>
+        </h2>
+        <div class="flex justify-center my-4 text-[#ed563b]">
+          <svg class="w-11 h-4" viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M2 10 L10 3 L18 10 L26 3 L34 10 L42 3" />
+          </svg>
+        </div>
+        <p class="text-sm text-slate-500 leading-relaxed">
+          Explore specialized daily group sessions led by certified coaches to keep every workout challenging and effective.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-4 space-y-5">
+          <div class="w-full flex items-center gap-4 p-6 rounded-md shadow-md bg-white text-left border border-slate-100">
+            <span class="w-9 h-9 flex items-center justify-center text-[#ed563b] text-2xl">
+              <i class="fa-solid fa-dumbbell"></i>
+            </span>
+            <span class="text-base font-bold text-[#ed563b]">First Training Class</span>
+          </div>
+
+          <div class="w-full flex items-center gap-4 p-6 rounded-md shadow-md bg-white text-left border border-slate-100">
+            <span class="w-9 h-9 flex items-center justify-center text-[#ed563b] text-2xl">
+              <i class="fa-solid fa-dumbbell"></i>
+            </span>
+            <span class="text-base font-bold text-slate-900">Second Training Class</span>
+          </div>
+
+          <div class="w-full flex items-center gap-4 p-6 rounded-md shadow-md bg-white text-left border border-slate-100">
+            <span class="w-9 h-9 flex items-center justify-center text-[#ed563b] text-2xl">
+              <i class="fa-solid fa-dumbbell"></i>
+            </span>
+            <span class="text-base font-bold text-slate-900">Third Training Class</span>
+          </div>
+
+          <div class="w-full flex items-center gap-4 p-6 rounded-md shadow-md bg-white text-left border border-slate-100">
+            <span class="w-9 h-9 flex items-center justify-center text-[#ed563b] text-2xl">
+              <i class="fa-solid fa-dumbbell"></i>
+            </span>
+            <span class="text-base font-bold text-slate-900">Fourth Training Class</span>
+          </div>
+
+          <a href="#schedule" class="block w-full bg-[#ed563b] hover:bg-[#f9735b] text-white text-center font-bold text-base py-5 rounded-md shadow-md transition-colors">
+            View All Schedules
+          </a>
+        </div>
+
+        <div class="lg:col-span-8">
+          <div class="overflow-hidden rounded-md mb-7">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" alt="Training Class" class="w-full h-[340px] sm:h-[380px] object-cover" />
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-4">First Training Class</h4>
+          <p class="text-sm text-slate-500 leading-7 mb-7">
+            Build explosive power and core endurance through barbell complexes, kettlebell circuits, and coached strength progressions tailored for all experience levels.
+          </p>
+          <a href="#schedule" class="inline-block bg-[#ed563b] hover:bg-[#f9735b] text-white text-xs font-semibold uppercase tracking-wider px-6 py-3.5 transition-colors">
+            View Schedule
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="schedule-section">
+    <div class="schedule-overlay"></div>
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <h2 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-wide text-white">
+          Classes <span class="text-[#ed563b]">Schedule</span>
+        </h2>
+        <div class="flex justify-center my-4 text-[#ed563b]">
+          <svg class="w-11 h-4" viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M2 10 L10 3 L18 10 L26 3 L34 10 L42 3" />
+          </svg>
+        </div>
+        <p class="text-sm text-slate-200 leading-relaxed">
+          View morning and afternoon session times along with your assigned instructor throughout the week.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-sm font-medium mb-10">
+        <span class="text-[#ed563b]">Monday</span>
+        <span class="text-white/50">/</span>
+        <span class="text-white">Tuesday</span>
+        <span class="text-white/50">/</span>
+        <span class="text-white">Wednesday</span>
+        <span class="text-white/50">/</span>
+        <span class="text-white">Thursday</span>
+        <span class="text-white/50">/</span>
+        <span class="text-white">Friday</span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse border border-white/40 text-center text-xs sm:text-sm">
+          <tbody>
+            <tr>
+              <td class="border border-white/40 py-7 px-4 font-medium">Fitness Class</td>
+              <td class="border border-white/40 py-7 px-4">10:00AM - 11:30AM</td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4">William G. Stewart</td>
+            </tr>
+            <tr>
+              <td class="border border-white/40 py-7 px-4 font-medium">Muscle Training</td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4">Paul D. Newman</td>
+            </tr>
+            <tr>
+              <td class="border border-white/40 py-7 px-4 font-medium">Body Building</td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4">2:00PM - 3:30PM</td>
+              <td class="border border-white/40 py-7 px-4">Boyd C. Harris</td>
+            </tr>
+            <tr>
+              <td class="border border-white/40 py-7 px-4 font-medium">Yoga Training Class</td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4">Hector T. Daigle</td>
+            </tr>
+            <tr>
+              <td class="border border-white/40 py-7 px-4 font-medium">Advanced Training</td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4"></td>
+              <td class="border border-white/40 py-7 px-4">Bret D. Bowers</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-wide text-slate-900">
+          Expert <span class="text-[#ed563b]">Trainers</span>
+        </h2>
+        <div class="flex justify-center my-4 text-[#ed563b]">
+          <svg class="w-11 h-4" viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M2 10 L10 3 L18 10 L26 3 L34 10 L42 3" />
+          </svg>
+        </div>
+        <p class="text-sm text-slate-500 leading-relaxed">
+          Train alongside dedicated professionals committed to safe technique, personalized feedback, and steady progress.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-md shadow-lg p-7 border border-slate-100">
+          <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800&q=80" alt="Bret D. Bowers" class="w-full h-60 object-cover rounded-md mb-6" />
+          <span class="block text-xs font-semibold text-[#ed563b] mb-1">Strength Trainer</span>
+          <h4 class="text-lg font-bold text-slate-900 mb-3">Bret D. Bowers</h4>
+          <p class="text-sm text-slate-500 leading-relaxed mb-5">
+            Specializes in functional strength conditioning, barbell mechanics, and sustainable athletic performance.
+          </p>
+          <div class="flex items-center space-x-4 text-slate-800 text-sm">
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-md shadow-lg p-7 border border-slate-100">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="Hector T. Daigl" class="w-full h-60 object-cover rounded-md mb-6" />
+          <span class="block text-xs font-semibold text-[#ed563b] mb-1">Muscle Trainer</span>
+          <h4 class="text-lg font-bold text-slate-900 mb-3">Hector T. Daigl</h4>
+          <p class="text-sm text-slate-500 leading-relaxed mb-5">
+            Focuses on targeted hypertrophy programming, mobility balance, and disciplined resistance routines.
+          </p>
+          <div class="flex items-center space-x-4 text-slate-800 text-sm">
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-md shadow-lg p-7 border border-slate-100">
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=80" alt="Paul D. Newman" class="w-full h-60 object-cover rounded-md mb-6" />
+          <span class="block text-xs font-semibold text-[#ed563b] mb-1">Power Trainer</span>
+          <h4 class="text-lg font-bold text-slate-900 mb-3">Paul D. Newman</h4>
+          <p class="text-sm text-slate-500 leading-relaxed mb-5">
+            Dedicated to high-intensity conditioning, powerlifting fundamentals, and total-body endurance training.
+          </p>
+          <div class="flex items-center space-x-4 text-slate-800 text-sm">
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#top" class="hover:text-[#ed563b] transition-colors"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact-us" class="grid grid-cols-1 lg:grid-cols-2">
+    <div class="min-h-[450px] lg:min-h-[560px]">
+      <iframe
+        src="https://maps.google.com/maps?q=Av.%20L%C3%BAcio%20Costa,%20Rio%20de%20Janeiro%20-%20RJ,%20Brazil&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        class="w-full h-full border-0"
+        allowfullscreen=""
+        loading="lazy"
+      ></iframe>
+    </div>
+
+    <div class="contact-form-bg">
+      <div class="contact-overlay"></div>
+      <form class="relative z-10 w-full max-w-lg bg-white rounded-md p-8 sm:p-10 shadow-xl">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+          <input type="text" required placeholder="Your Name*" class="w-full border border-slate-200 px-4 py-3 text-xs text-slate-700 focus:outline-none focus:border-[#ed563b]" />
+          <input type="email" required placeholder="Your Email*" class="w-full border border-slate-200 px-4 py-3 text-xs text-slate-700 focus:outline-none focus:border-[#ed563b]" />
+        </div>
+        <div class="mb-5">
+          <input type="text" placeholder="Subject" class="w-full border border-slate-200 px-4 py-3 text-xs text-slate-700 focus:outline-none focus:border-[#ed563b]" />
+        </div>
+        <div class="mb-6">
+          <textarea rows="5" required placeholder="Message" class="w-full border border-slate-200 px-4 py-3 text-xs text-slate-700 focus:outline-none focus:border-[#ed563b] resize-none"></textarea>
+        </div>
+        <button type="submit" class="bg-[#ed563b] hover:bg-[#f9735b] text-white text-xs font-semibold uppercase tracking-wider px-7 py-3.5 transition-colors">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="py-8 bg-white text-center text-xs text-slate-600">
+    <p>
+      Copyright &copy; 2026 Training Studio - Designed by <span class="text-[#ed563b] font-medium">Training Studio</span>
+    </p>
+  </footer>
+
+</body>
+</html>
